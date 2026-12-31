@@ -11,7 +11,7 @@ const ICON_LINKEDIN = `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.
 // Replace each # with the real profile link when the accounts exist
 const SOCIALS = `
   <div class="socials">
-    <a href="https://x.com/spurax" aria-label="X">${ICON_X}</a>
+       <a href="https://x.com/spurax_official" aria-label="X">${ICON_X}</a>
     <a href="https://www.linkedin.com/company/spurax/" aria-label="LinkedIn">${ICON_LINKEDIN}</a>
   </div>`;
 
