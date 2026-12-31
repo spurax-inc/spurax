@@ -57,7 +57,7 @@ const FOOTER = `
         <div>
           <h4>Contact</h4>
           <ul>
-            <li><a href="mailto:info@spurax.com">info@spurax.com</a></li>
+            <li><a href="mailto:info@spurax.xyz">info@spurax.xyz</a></li>
             <li>Lagos, Nigeria</li>
             <li>${SOCIALS}</li>
           </ul>
@@ -125,7 +125,7 @@ if (contactForm) {
     const data = new FormData(contactForm);
     const subject = encodeURIComponent('[' + data.get('topic') + '] from ' + data.get('name'));
     const body = encodeURIComponent(data.get('message') + '\n\nFrom: ' + data.get('name') + '\nEmail: ' + data.get('email'));
-    window.location.href = 'mailto:info@spurax.com?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:info@spurax.xyz?subject=' + subject + '&body=' + body;
   });
 }
 // ===== 7. Hero video slider: plays each video, then slides to the next =====
